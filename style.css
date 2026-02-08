@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=LINE+Seed+JP&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+.a__button {
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+}
+
+.a__button--login {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+* {
+    color: #d6d6d6;
+}
+
+.header__logo {
+    width: 100px;
+    margin-left: 50px;
+}
+
+.nav-links {
+    display: flex;
+    list-style-type: none;
+    padding-right: 20px;
+}
+
+@media screen and (max-width: 700px) {
+    .nav-links {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+}
+
+.nav-link__item {
+    padding-right: 20px;
+    text-decoration: none;
+    transition-duration: 0.5s;
+    color: #d6d6d6;
+}
+
+.nav-link__item:hover {
+    color: white;
+    font-size: 19px;
+    transition-duration: 0, 5s;
+}
+
+.header__logo-line {
+    margin-left: 25px;
+    font-size: 50px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.button__span {
+    color: black;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+
+.level-scale {
+    width: 100px;
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.level {
+    display: flex;
+    align-items: center;
+    background-color: #131212;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 32px;
+    position: relative;
+    margin-right: 700px;
+    margin-left: 400px;
+}
+
+.level::before {
+    content: '';
+    display: block;
+    width: calc(var(--level, 1) * 10px);
+    height: 32px;
+    background-color: var(--color);
+    transition: width 0.3s ease;
+}
+
+.level-label {
+    position: absolute;
+    left: 12px;
+    color: white;
+    font-size: 14px;
+    text-shadow: 0 0 2px rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.section-skills__info {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.top-gamers {
+    border: #FF0000 5px solid;
+    padding: 10px 25px;
+}
+
+footer p {
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+button {
+    color: black;
+}
+
+hr {
+    margin-top: 20px;
+}
+
+main {
+    margin: 0;
+    background-image: url(../img/Group\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.league-banner {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #00a65a;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.user-info {
+    display: flex;
+    gap: 10px;
+}
+
+.user-score {
+    display: flex;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.user-badge {
+    padding: 5px;
+}
+
+.music-player {
+    padding: 5px;
+    background-color: #333;
+    border-radius: 5px;
+}
+
+.main-container {
+    padding: 20px;
+}
+
+.team-selection {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.team-card {
+    width: 150px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #333;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.team-card.active {
+    background-color: #505050;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.team-card.active img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.level-pic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.level-pic img {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+.team-card.search {
+    background-color: #555;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.match-info {
+    display: flex;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.find-match {
+    padding: 10px 20px;
+    background-color: #FF0000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    align-items: center;
+}
+
+.matches-info {
+    font-weight: bold;
+}
+
+.p-nickname {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.p-sr {
+    font-size: 12px;
+    padding-top: 15px;
+    padding-left: 5px;
+}
+
+.active img {
+    width: 5%;
+}
+
+.wraper {
+    font-family: "Raleway", sans-serif;
+}
+
+.section-clubs {
+    margin-top: 20px;
+}
+
+.section-lvl {
+    width: 50px;
+    margin-bottom: 20px;
+}
+
+.registration {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    background-image: none;
+}
+
+.registration-form {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #222;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 4px;
+    background-color: #333;
+}
+
+.select-birthday {
+    width: 100px;
+    margin-left: 5px;
+}
+
+.button-registration {
+    margin-left: 200px;
+    width: 200px;
+    height: 40px;
+    background-color: #FF0000;
+    color: #ffffff;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+}
+
+.backround {
+    background-color: #000000;
+}
+
+.container-clubs {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.container-master {
+    display: flex;
+    margin-left: 100px;
+}
+
+.p-hp {
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.container-clubs-item {
+    border: #FF0000 solid 5px;
+    padding: 10px 25px;
+}
+
+.section-match {
+    display: flex;
+    justify-content: center;
+    background-color: #121212;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-match-type {
+    background-color: #830000;
+    border-radius: 20px;
+    padding-left: 20px;
+    padding-right: 30px;
+    padding-top: 20px;
+    margin-left: 20px;
+    max-width: 350px;
+}
+
+.type-match {
+    margin-right: 15px;
+    padding-top: 20px;
+}
+
+.background {
+    background-color: #121212;
+}
+ table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            color: white;
+            background-color: #121212;
+        }
+        th, td {
+            padding: 8px 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #121212;
+        }
+        .win {
+            color: green;
+        }
+        .lose {
+            color: red;
+        }
+        .level-up {
+            color: green;
+        }
+        .level-down {
+            color: red;
+        }
+        .kda, .stats {
+            font-family: monospace;
+        }
+ul{
+    text-decoration: none;
+}
